@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stratify Science - Elevate Homework. Master Concepts.</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f9; /* Light background */
+        }
+        .hero-gradient {
+            /* Deeper, more refined gradient */
+            background: linear-gradient(135deg, #3730A3 0%, #1E3A8A 100%); /* Deeper Indigo to Darker Blue */
+        }
+        /* Custom CSS for smoother animations on key elements */
+        .feature-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); /* Custom duration for card hover */
+        }
+        
+        /* Loading screen styling */
+        #loading-screen {
+            transition: opacity 0.7s ease-out;
+        }
+        /* Removed .form-container as the form section is moved */
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-white opacity-100">
+        <!-- Animated Logo/Text -->
+        <div class="animate-pulse">
+            <h1 class="text-4xl font-extrabold text-indigo-700">
+                <span class="text-indigo-900">Stratify</span> <span class="text-blue-600">Science</span>
+            </h1>
+        </div>
+        <p class="mt-2 text-sm text-gray-500 font-medium tracking-wider">Loading platform...</p>
+    </div>
+
+    <!-- Main Content -->
+    
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                
+                <!-- Logo & Motto -->
+                <div class="flex flex-col items-start space-y-0.5 pt-0.5"> 
+                    <a href="#" class="text-2xl font-extrabold text-indigo-700 leading-none">
+                        <span class="text-indigo-900">Stratify</span> <span class="text-blue-600">Science</span>
+                    </a>
+                    <p class="text-xs font-medium text-gray-500 tracking-wider uppercase">
+                        Made for students, by students.
+                    </p>
+                </div>
+                
+                <!-- Desktop Nav Links (Updated to link to the new file) -->
+                <nav class="hidden md:flex space-x-8" id="main-nav-links">
+                    <a href="#features" class="text-gray-600 hover:text-indigo-600 transition duration-150 font-medium nav-link">Features</a>
+                    <a href="#testimonial" class="text-gray-600 hover:text-indigo-600 transition duration-150 font-medium nav-link">Success</a>
+                    <a href="register_school.html" class="text-gray-600 hover:text-indigo-600 transition duration-150 font-medium">Register School</a>
+                </nav>
+
+                <!-- Action Button (Updated link to the new file) -->
+                <div class="hidden md:block">
+                    <a href="login.html" class="inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-xl shadow-md text-white bg-indigo-700 hover:bg-indigo-800 transition duration-150">
+                        Login
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button (Placeholder) -->
+                <button class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100 transition duration-150">
+                    <!-- Menu Icon SVG -->
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20 sm:py-32 text-white shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-indigo-300 uppercase tracking-widest text-sm font-semibold mb-3">Stratify Learning presents</p>
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight mb-6">
+                Elevate Homework. <br class="block sm:hidden">Master <span class="text-cyan-300">Science Concepts</span>.
+            </h1>
+            <p class="text-xl sm:text-2xl max-w-3xl mx-auto mb-10 text-indigo-100 opacity-90">
+                The adaptive learning platform that provides instant feedback, personalized paths, and rich data insights for every science teacher and student.
+            </p>
+            
+            <!-- Call to Action (Updated link to the new file) -->
+            <a href="register_school.html" class="inline-flex items-center justify-center px-10 py-4 border border-transparent text-base font-bold rounded-xl shadow-2xl text-indigo-900 bg-cyan-300 hover:bg-cyan-400 transition duration-500 transform hover:scale-105 hover:shadow-cyan-500/50">
+                Add your school
+            </a>
+
+            <!-- Science Visual Hook -->
+            <div class="mt-16 flex justify-center">
+                <!-- Placeholder for a stylized molecule or data visualization -->
+                <svg class="w-24 h-24 text-cyan-400 opacity-75 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="12" y1="2" x2="12" y2="12" stroke-width="2" />
+                    <line x1="12" y1="12" x2="19" y2="5" stroke-width="2" />
+                    <line x1="12" y1="12" x2="5" y2="5" stroke-width="2" />
+                    <line x1="12" y1="12" x2="19" y2="19" stroke-width="2" />
+                    <line x1="12" y1="12" x2="5" y2="19" stroke-width="2" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 sm:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 text-center mb-16">
+                How Stratify Science Transforms Learning
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <!-- Feature 1: Adaptive Learning -->
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:ring-4 hover:ring-cyan-200 border-t-4 border-cyan-500">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-cyan-100 text-cyan-600 mb-4 shadow-inner">
+                        <!-- Atom Icon -->
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9h-3a8 8 0 01-8-8v-2m0 0a8 8 0 018-8v2m0 0v-2" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Adaptive Quizzing</h3>
+                    <p class="text-gray-600">
+                        Our algorithm customizes difficulty in real-time, ensuring every student is challenged at their optimal learning level, moving beyond one-size-fits-all assignments.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Real-time Analytics -->
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:ring-4 hover:ring-indigo-200 border-t-4 border-indigo-600">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 text-indigo-600 mb-4 shadow-inner">
+                        <!-- Chart Icon -->
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15.022L12 12V3.055M12 12v6m0 0l-3-3m3 3l3-3" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Instant Gap Analysis</h3>
+                    <p class="text-gray-600">
+                        Teachers get immediate, visualized data on class mastery and individual knowledge gaps, turning hours of grading into actionable insights for focused instruction.
+                    </p>
+                </div>
+
+                <!-- Feature 3: Interactive Explanations -->
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl hover:ring-4 hover:ring-green-200 border-t-4 border-green-600">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-full bg-green-100 text-green-600 mb-4 shadow-inner">
+                        <!-- Book/Learning Icon -->
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.467 9.58 5 8 5c-4 0-4 4-4 8s4 8 8 8 4-4 4-8V6.253M12 6.253c1.168-.616 2.42-.99 4-.99 4 0 4 4 4 8s-4 8-8 8m0-8l3.24-3.24" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Rich Content Library</h3>
+                    <p class="text-gray-600">
+                        From dynamic simulations to step-by-step video explanations, students receive immediate instructional support right when they need it, reducing confusion.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Teacher Endorsement Section -->
+    <section id="testimonial" class="py-20 sm:py-28 bg-indigo-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold text-indigo-900 mb-12">
+                Proven Success in Classrooms
+            </h2>
+            <div class="bg-white p-8 sm:p-12 rounded-3xl shadow-2xl relative">
+                <!-- Quote Icon SVG -->
+                <svg class="w-10 h-10 text-indigo-300 absolute top-0 left-0 mt-6 ml-6 opacity-70" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M13.2 11.4c0-2.1 1.7-3.8 3.8-3.8s3.8 1.7 3.8 3.8-1.7 3.8-3.8 3.8-3.8-1.7-3.8-3.8zm-7.6 0c0-2.1 1.7-3.8 3.8-3.8s3.8 1.7 3.8 3.8-1.7 3.8-3.8 3.8-3.8-1.7-3.8-3.8z"/>
+                </svg>
+                
+                <p class="text-2xl italic text-gray-700 leading-relaxed mb-6">
+                    "Stratify Science has revolutionized how I assign homework. The depth of the data gives me the power to target specific learning deficiencies, saving me hours of diagnostic work every week. My students' mastery scores jumped 15% in one semester."
+                </p>
+                <div class="mt-8">
+                    <p class="font-bold text-lg text-indigo-800">Dr. Helena Vance</p>
+                    <p class="text-sm text-gray-500">AP Chemistry Educator, Metropolitan School District</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section (Now directs to the separate registration page) -->
+    <section class="py-20 sm:py-28 bg-indigo-700 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold mb-4">Ready to Transform Your Science Department?</h2>
+            <p class="text-xl mb-8 text-indigo-200">Start today by registering your school to gain administrator access.</p>
+            <a href="register_school.html" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-bold rounded-xl shadow-2xl text-indigo-900 bg-cyan-300 hover:bg-cyan-400 transition duration-500 transform hover:scale-105">
+                Register Your School Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer (Updated links for consistency) -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div class="col-span-2 md:col-span-1">
+                    <h4 class="text-xl font-extrabold text-blue-400 mb-2">Stratify Science</h4>
+                    <p class="text-sm text-gray-400">by Stratify Learning</p>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold mb-3">Product</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#features" class="hover:text-white transition duration-150 nav-link">Features</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">Curriculum</a></li>
+                        <li><a href="register_school.html" class="hover:text-white transition duration-150">Add Your School</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold mb-3">Company</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition duration-150">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold mb-3">Support</h5>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition duration-150">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">System Status</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-150">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-400">&copy; 2025 Stratify Learning, Inc. All rights reserved. | <a href="#" class="hover:text-white">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Firebase and Loading Screen (Logic removed as it's now in register_school.html) -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Mandatory global variables for the Canvas environment (kept for potential future features)
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        /**
+         * Initializes Firebase (Basic init for future use, but no heavy logic here).
+         */
+        async function setupFirebaseAndAuth() {
+            try {
+                if (!firebaseConfig) return;
+                
+                const app = initializeApp(firebaseConfig);
+                const auth = getAuth(app);
+                getFirestore(app);
+
+                // Basic auth attempt for persistent session
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+            } catch (error) {
+                console.error("Basic Firebase Init Error:", error);
+            }
+        }
+
+        // --- Loading Screen & Smooth Scrolling ---
+        window.onload = function() {
+            // 1. Initialize Firebase services
+            setupFirebaseAndAuth();
+
+            // 2. Hide Loading Screen
+            const loader = document.getElementById('loading-screen');
+            setTimeout(() => {
+                loader.style.opacity = '0';
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 700); 
+            }, 1000); 
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 3. Smooth Scrolling for internal links (features, testimonial)
+            const navLinks = document.querySelectorAll('a[href^="#"]:not([href="#"])');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault(); 
+                    
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start' 
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
